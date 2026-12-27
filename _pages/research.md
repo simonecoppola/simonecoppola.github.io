@@ -30,7 +30,7 @@ Similarly to all other living organisms, microbes have developed ways to sense w
 Chemical gradients are not the only changes in the environment to which microorganisms can respond. It has been shown that algae can respond to illumination gradients (phototaxis), and both sperm and bacteria can respond to flow gradients (rheotaxis). Similarly, it is possible to observe responses from topographical gradients (topotaxis) and temperature gradients (thermotaxis).
 My PhD research focused on understanding how microorganisms respond to these different types of gradients, and how we could take advantage of these responses for bioengineering purposes through microfluidics.
 
-At Oxford, I also studied how bacteria glide over surfaces, a form of motility that does not rely on flagella.
+In the Berry Lab, I also studied how bacteria glide over surfaces, a form of motility that does not rely on flagella.
 
 ### Relevant papers
 
