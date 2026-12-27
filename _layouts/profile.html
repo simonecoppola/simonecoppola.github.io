@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% unless page.home %}{{ page.title | escape }} · {% endunless %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% include microscope.html %}
+  <link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url }}">
+  {% feed_meta %}
+</head>
+<body>
+  <header>
+    <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav aria-label="Main">
+      <a href="{{ '/about-me/' | relative_url }}">About</a>
+      <a href="{{ '/research/' | relative_url }}">Research</a>
+      <a href="{{ '/' | relative_url }}#news">News &amp; blog</a>
+      <a href="{{ '/publications/' | relative_url }}">Publications</a>
+    </nav>
+  </header>
+  <main>
+    {% if page.home %}
+      {{ content }}
+    {% else %}
+      <article class="prose">
+        <h1>{{ page.title }}</h1>
+        {{ content }}
+      </article>
+    {% endif %}
+  </main>
+</body>
+</html>

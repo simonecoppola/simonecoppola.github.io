@@ -1,0 +1,20 @@
+- title: High-throughput imaging for bacterial gene function
+  summary: >-
+    In the Holden Lab, I develop high-throughput microscopy and image analysis tools to study bacterial gene function. I’m particularly interested in using these tools to study cell division and cell wall remodelling.
+  papers: [micromorph]
+
+- title: Single-molecule microscopy
+  summary: >-
+    I build microscopes that track individual molecules in 3D across a wide field of view. At Oxford, I used this approach to study the machinery that allows bacteria to glide over surfaces.
+  papers: [gliding]
+
+- title: Microbial motility
+  summary: >-
+    I study how microbes move, from the way bacteria glide along a surface to how swimming algae respond to a sudden change in viscosity.
+  papers: [gliding, ratchets, algae]
+
+- title: Open-source tools
+  summary: >-
+    I share software for analysing microscopy images and experimental data, including micromorph, a Python toolkit for measuring microbial cell size and shape.
+  papers: [micromorph]
+  tools: true

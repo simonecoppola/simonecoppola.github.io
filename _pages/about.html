@@ -1,0 +1,76 @@
+---
+layout: profile
+home: true
+permalink: /
+title: Simone Coppola
+excerpt: "Postdoctoral researcher at the University of Warwick studying bacterial growth, division and motility."
+redirect_from:
+  - /about/
+  - /about.html
+---
+<section class="intro">
+  <div>
+    <h1>{{ site.title }}</h1>
+    <p>I am a postdoctoral researcher at the University of Warwick. I study how bacteria move, grow and divide. In the Holden Lab, I develop high-throughput super-resolution microscopes and image analysis tools to understand gene function from single-cell data.</p>
+    <div class="links">
+      <a href="{{ site.author.googlescholar | escape }}">Google Scholar ↗</a>
+      <a href="https://github.com/{{ site.author.github }}">GitHub ↗</a>
+      <a href="https://holdenlab.github.io/">Holden Lab ↗</a>
+    </div>
+  </div>
+  <div class="portrait"><img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="Simone Coppola"></div>
+</section>
+
+<section id="research">
+  <h2>Research &amp; tools</h2>
+  <div class="grid">
+    {% for topic in site.data.research %}
+      <article>
+        <h3><a href="{{ '/research/' | relative_url }}#{{ topic.title | slugify }}">{{ topic.title }}</a></h3>
+        <p>{{ topic.summary }}</p>
+        {% if topic.tools %}
+          <p><a href="https://pypi.org/project/micromorph/">micromorph ↗</a> measures cell size and shape from microscopy images in Python.</p>
+          <p>After <a href="https://doi.org/10.1073/pnas.2619440123">Kim et al. ↗</a> published their <i>B. subtilis</i> screen, I built the <a href="{{ '/bsub-screen-explorer.html' | relative_url }}">Phenotypic Landscape Explorer ↗</a> to browse their data (Dataset S4).</p>
+        {% endif %}
+        <details>
+          <summary>Relevant papers</summary>
+          {% for key in topic.papers %}
+            {% assign paper = site.publications | where: 'key', key | first %}
+            <a href="{{ paper.paperurl }}">{{ paper.title }} ↗</a>
+          {% endfor %}
+        </details>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="news">
+  <h2>News &amp; blog</h2>
+  {% assign items = site.data.news | concat: site.posts | sort: 'date' | reverse %}
+  {% for item in items %}
+    <div class="entry">
+      <time datetime="{{ item.date | date: '%F' }}">{{ item.date | date: '%-d %b %Y' }}</time>
+      {% if item.url %}
+        <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+      {% else %}
+        <div>{{ item.text | markdownify }}</div>
+      {% endif %}
+    </div>
+  {% endfor %}
+</section>
+
+<section id="papers">
+  <h2>Selected publications</h2>
+  {% assign papers = site.publications | sort: 'date' | reverse %}
+  {% for paper in papers limit:4 %}
+    <a class="row" href="{{ paper.paperurl }}">
+      <time>{{ paper.date | date: '%Y' }}</time>
+      <div>
+        <h3>{{ paper.title }}</h3>
+        <p>{{ paper.authors }} · <i>{{ paper.venue }}</i></p>
+      </div>
+      <span aria-hidden="true">↗</span>
+    </a>
+  {% endfor %}
+  <a class="more" href="{{ '/publications/' | relative_url }}">All publications →</a>
+</section>

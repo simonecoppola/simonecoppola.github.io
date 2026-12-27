@@ -81,7 +81,7 @@ analytics:
 # Site Author
 author:
   name             : "Simone Coppola"
-  avatar           : "profile.png"
+  avatar           : "simone-avatar.jpeg"
   bio              : "Postdoctoral Researcher at the University of Warwick | single-molecules, microscopy, image processing"
   location         : "University of Warwick, UK"
   employer         :
@@ -123,6 +123,7 @@ include:
   - _pages
   - files
 exclude:
+  - images/simone-profile.jpeg
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

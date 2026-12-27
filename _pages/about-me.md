@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: profile
 title: "About Me"
 permalink: /about-me/
 author_profile: true
